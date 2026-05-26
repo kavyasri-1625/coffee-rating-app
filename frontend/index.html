@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Rating App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-content">
+      <span class="logo">☕</span>
+      <h1>Coffee Ratings</h1>
+      <p class="subtitle">Vote for your favorite brew</p>
+    </div>
+  </header>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <!-- Main content -->
+  <main>
+    <div id="loading" class="loading-screen">
+      <div class="spinner"></div>
+      <p>Loading coffees...</p>
+    </div>
+
+    <div id="coffee-grid" class="coffee-grid" role="list"></div>
+  </main>
+
+  <!-- Card template -->
+  <template id="card-template">
+    <article class="coffee-card" role="listitem">
+      <div class="card-image-wrap">
+        <img class="card-img" src="" alt="" loading="lazy" />
+        <span class="rank-badge"></span>
+      </div>
+      <div class="card-body">
+        <h2 class="card-name"></h2>
+        <p class="card-desc"></p>
+        <div class="card-footer">
+          <span class="vote-count" aria-label="votes">
+            <span class="vote-icon">🗳️</span>
+            <span class="vote-number">0</span> votes
+          </span>
+          <button class="vote-btn" aria-label="Vote">Vote</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
